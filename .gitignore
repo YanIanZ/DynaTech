@@ -1,12 +1,12 @@
+/build/
+/.gradle/
 /bin/
 /.settings/
-/target/
 /.idea/
-*.iml
+**/*.iml
 .project
 .classpath
 dependency-reduced-pom.xml
 .DS_Store
 /.vscode
-Notes.txt
 .factorypath

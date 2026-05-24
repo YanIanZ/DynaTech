@@ -1,6 +1,6 @@
 package me.profelements.dynatech;
 
-import io.github.bakedlibs.dough.updater.BlobBuildUpdater;
+import dev.yanianz.star.updater.BlobBuildUpdater;
 import io.github.thebusybiscuit.slimefun4.api.MinecraftVersion;
 import io.github.thebusybiscuit.slimefun4.api.SlimefunAddon;
 import io.github.thebusybiscuit.slimefun4.implementation.Slimefun;
@@ -50,6 +50,7 @@ public class DynaTech extends JavaPlugin implements SlimefunAddon {
 
     @Override
     public void onEnable() {
+        getLogger().log(java.util.logging.Level.INFO, "Maintained by iYanZ");
         setInstance(this);
         rRegistry = RecipeRegistry.init();
         lRegistry = LiquidRegistry.init();
