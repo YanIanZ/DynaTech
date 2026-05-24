@@ -36,6 +36,9 @@ dependencies {
     implementation("com.github.YanIanZ.Star:star-api:v2.0.2")
     implementation("com.github.Slimefun-Addon-Community:extrautils:73e76ac")
     implementation("org.bstats:bstats-bukkit:1.8")
+    compileOnly(files("lib-stubs/infinityexpansion-stub.jar"))
+    compileOnly(files("lib-stubs/exoticgarden-stub.jar"))
+    compileOnly(files("lib-stubs/gastronomicon-stub.jar"))
 }
 
 tasks.shadowJar {

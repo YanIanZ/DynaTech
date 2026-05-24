@@ -6,8 +6,13 @@ import me.profelements.dynatech.registries.Registries;
 import com.google.common.base.Preconditions;
 
 import io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack;
+import org.bukkit.inventory.ItemStack;
 
 public record ItemWrapper(TypedKey<ItemWrapper> key, SlimefunItemStack stack) {
+
+    public ItemStack item() {
+        return stack.item();
+    }
 
     public static ItemWrapper create(TypedKey<ItemWrapper> key, SlimefunItemStack stack) {
         Preconditions.checkNotNull(key);

@@ -1,5 +1,6 @@
 package me.profelements.dynatech.registries;
 
+import io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack;
 import io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType;
 import io.github.thebusybiscuit.slimefun4.libraries.dough.collections.RandomizedSet;
 import me.mrCookieSlime.Slimefun.Objects.SlimefunItem.abstractItems.MachineRecipe;
@@ -24,31 +25,31 @@ public class RecipeTypes {
     }
 
     public static final RecipeType SCOOPING = new RecipeType(Keys.SCOOPING.key(),
-            new CustomItemStack(Material.IRON_SHOVEL, "Use the Scoop to get this item."));
+            new SlimefunItemStack("dynatech:scooping", CustomItemStack.create(Material.IRON_SHOVEL, "Use the Scoop to get this item.")));
 
     public static final RecipeType OVENING = new RecipeType(Keys.OVENING.key(),
-            new CustomItemStack(Material.SMOKER, "Throw into the Coal Coke Oven multiblock"));
+            new SlimefunItemStack("dynatech:ovening", CustomItemStack.create(Material.SMOKER, "Throw into the Coal Coke Oven multiblock")));
 
     public static final RecipeType BLOCK_DROP = new RecipeType(Keys.BLOCK_DROP.key(),
-            new CustomItemStack(Material.COBWEB, "Drops from a block"));
+            new SlimefunItemStack("dynatech:block_drop", CustomItemStack.create(Material.COBWEB, "Drops from a block")));
 
     public static final RecipeType TREE_GROWTH_CHAMBER = new RecipeType(Keys.TREE_GROWTH_CHAMBER.key(),
-            new CustomItemStack(Material.LIME_CONCRETE, "Throw into the Tree Growth Chamber machine"));
+            new SlimefunItemStack("dynatech:tree_growth_chamber", CustomItemStack.create(Material.LIME_CONCRETE, "Throw into the Tree Growth Chamber machine")));
 
     public static final RecipeType MATERIAL_HIVE = new RecipeType(Keys.MATERIAL_HIVE.key(),
-            Items.MATERIAL_HIVE.stack(),
+            Items.MATERIAL_HIVE.item(),
             (recipe, output) -> {
                 MaterialHive materialHive = ((MaterialHive) Items.MATERIAL_HIVE.stack().getItem());
                 materialHive.getMachineRecipes().add(new MachineRecipe(1800, recipe, new ItemStack[] { output }));
             });
 
     public static final RecipeType PETAL_APOTHECARY = new RecipeType(Keys.PETAL_APOTHECARY.key(),
-            Items.PETAL_APOTHECARY.stack(),
+            Items.PETAL_APOTHECARY.item(),
             (recipe, output) -> {
 
             });
 
-    public static final RecipeType ORECHID = new RecipeType(Keys.ORECHID.key(), Items.ORECHID.stack(),
+    public static final RecipeType ORECHID = new RecipeType(Keys.ORECHID.key(), Items.ORECHID.item(),
             (recipe, output) -> {
                 // Grab first item for input
                 Material inputMaterial = recipe[0].getType();
